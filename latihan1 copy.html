@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata - Rhafi Pangestu G</title>
+    <!-- Import Font Google (Poppins) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #f8fafc;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 650px;
+            width: 100%;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            background: linear-gradient(to right, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .header p {
+            color: #94a3b8;
+            font-size: 0.95rem;
+            margin-top: 5px;
+        }
+
+        .profile-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .info-item {
+            background: #0f172a;
+            padding: 15px 20px;
+            border-radius: 12px;
+            border-left: 4px solid #38bdf8;
+        }
+
+        .info-item label {
+            display: block;
+            font-size: 0.8rem;
+            color: #94a3b8;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 4px;
+        }
+
+        .info-item span {
+            font-weight: 600;
+            font-size: 1.05rem;
+            color: #f8fafc;
+        }
+
+        .table-container {
+            overflow-x: auto;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #0f172a;
+            text-align: left;
+        }
+
+        th {
+            background: #1e293b;
+            color: #38bdf8;
+            padding: 14px 18px;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        td {
+            padding: 14px 18px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            color: #cbd5e1;
+            font-size: 0.95rem;
+        }
+
+        tr:hover {
+            background: rgba(56, 189, 248, 0.05);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="header">
+            <h1>Profil Biodata</h1>
+            <p>Informasi Peserta Pelatihan IT</p>
+        </div>
+
+        <!-- Kartu Ringkasan Informasi -->
+        <div class="profile-info">
+            <div class="info-item">
+                <label>Nama Lengkap</label>
+                <span>Rhafi Pangestu G</span>
+            </div>
+            <div class="info-item">
+                <label>Domisili</label>
+                <span>Kab. Bandung</span>
+            </div>
+            <div class="info-item">
+                <label>Pendidikan</label>
+                <span>SMAN 1 Ciparay</span>
+            </div>
+            <div class="info-item">
+                <label>Fokus</label>
+                <span>IT & Development</span>
+            </div>
+        </div>
+
+        <!-- Tabel Detail -->
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nama</th>
+                        <th>Pendidikan</th>
+                        <th>Alamat</th>
+                        <th>Alasan Masuk Pelatihan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Rhafi Pangestu G</td>
+                        <td>SMAN 1 Ciparay</td>
+                        <td>Kab. Bandung</td>
+                        <td>Ingin menguasai lebih dalam di dunia IT</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>
